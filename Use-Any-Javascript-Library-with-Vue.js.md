@@ -202,3 +202,5 @@ new Vue({
   }
 })
 ```
+
+[@anthonygore](https://twitter.com/@anthonygore)
