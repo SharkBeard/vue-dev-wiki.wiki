@@ -6,3 +6,6 @@
 
 ## Pages
 None yet. =[
+
+## Solutions
+* [Use Any Javascript Library with Vue.js](https://vuejsdevelopers.com/2017/04/22/vue-js-libraries-plugins/) ([mirror](https://github.com/SharkBeard/vue-dev-wiki/wiki/Use-Any-Javascript-Library-with-Vue.js))
